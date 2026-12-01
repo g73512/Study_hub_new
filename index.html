@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b1020">
+<meta name="description" content="STUDY HUB helps students discover careers, find trusted learning resources, plan study goals and build useful skills.">
+<title>STUDY HUB — Learn · Grow · Achieve</title>
+<style>
+:root{--bg:#0a1020;--panel:#121c31;--panel2:#192740;--line:#2a3b59;--text:#eef4ff;--muted:#a5b2ca;--cyan:#61e6f2;--purple:#b69aff;--green:#70e0ad;--gold:#ffd477;--red:#ff8297;--shadow:0 18px 50px #0005}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% -10%,#3c2d70 0,transparent 32%),radial-gradient(ellipse at 0 45%,#124357 0,transparent 27%),var(--bg);color:var(--text);font:15px/1.55 system-ui,-apple-system,Segoe UI,Arial,sans-serif}button,input,textarea,select{font:inherit}button,a{touch-action:manipulation}button{cursor:pointer}a{color:var(--cyan)}.layout{min-height:100vh}.sidebar{position:fixed;inset:0 auto 0 0;width:252px;padding:22px 15px;background:#091020f2;border-right:1px solid var(--line);overflow:auto;z-index:20}.brand{display:flex;gap:11px;align-items:center;padding:4px 8px 22px}.logo{width:43px;height:43px;border-radius:14px;background:linear-gradient(135deg,var(--cyan),var(--purple));display:grid;place-items:center;color:#081321;font-weight:1000;font-size:22px}.brand strong{display:block;letter-spacing:1.2px;font-size:17px}.brand small{font-size:10px;color:var(--muted);letter-spacing:1px}.navlabel{font-size:10px;letter-spacing:1.5px;color:#7183a2;padding:13px 10px 5px;font-weight:800}.nav{width:100%;border:0;background:transparent;color:#bac7dd;text-align:left;padding:10px 11px;border-radius:11px;margin:2px 0;display:flex;gap:11px;align-items:center}.nav:hover,.nav.active{background:linear-gradient(90deg,#203752,#30284e);color:white}.nav.active{box-shadow:inset 3px 0 var(--cyan)}.nav .ico{width:22px;text-align:center}.side-note{margin:20px 6px;padding:13px;border:1px solid var(--line);border-radius:13px;color:var(--muted);font-size:11px}.main{margin-left:252px;max-width:1600px;padding:25px clamp(15px,3vw,42px) 80px}.topbar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:22px}.eyebrow{font-size:10px;font-weight:850;letter-spacing:1.7px;color:var(--cyan)}h1{font-size:clamp(24px,3vw,34px);margin:4px 0}h2{font-size:22px;margin:10px 0}h3{font-size:17px;margin:4px 0 8px}p{margin:7px 0}.muted{color:var(--muted)}.tiny{font-size:11px}.page{display:none}.page.active{display:block}.hero{padding:clamp(22px,4vw,38px);border:1px solid #425174;border-radius:22px;background:linear-gradient(115deg,#1a3c53,#302854 65%,#17414b);box-shadow:var(--shadow);margin-bottom:18px}.hero h2{font-size:clamp(28px,4vw,43px);line-height:1.13;max-width:700px;margin:9px 0}.hero p{color:#d1deef;max-width:690px}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}.grid.two{grid-template-columns:repeat(2,minmax(0,1fr))}.grid.four{grid-template-columns:repeat(4,minmax(0,1fr))}.card{background:linear-gradient(145deg,#17243b,#10192b);border:1px solid var(--line);border-radius:17px;padding:17px;min-width:0}.card p{color:var(--muted);font-size:13px}.stat{font-size:28px;font-weight:900}.label{font-size:10px;letter-spacing:1px;color:var(--muted);font-weight:800}.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;border:0;border-radius:10px;padding:10px 14px;margin:4px 4px 4px 0;background:linear-gradient(110deg,var(--cyan),#8af0d0);color:#071522;font-weight:850;text-decoration:none}.btn.secondary{background:#202e49;border:1px solid #3a4e70;color:var(--text)}.btn.purple{background:linear-gradient(110deg,#a78bfa,#dfb0ff);color:#17102b}.btn.danger{background:#512b3a;color:#ffd0d8}.btn.small{font-size:12px;padding:8px 11px}.field,select,textarea{width:100%;padding:11px 12px;margin:5px 0 12px;border:1px solid #354969;border-radius:10px;background:#0c1629;color:var(--text)}textarea{resize:vertical}.toolbar{display:flex;gap:10px;flex-wrap:wrap}.toolbar>*{flex:1;min-width:170px}.sectionhead{display:flex;justify-content:space-between;align-items:end;gap:12px;margin:22px 0 10px}.featureicon{font-size:27px}.tag{display:inline-block;background:#263854;color:#c6eaf0;border-radius:30px;padding:4px 9px;font-size:10px;margin:3px}.progress{height:9px;background:#2a3851;border-radius:20px;overflow:hidden;margin:9px 0}.progress span{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--cyan),var(--purple));transition:width .25s}.taskrow,.noterow{display:flex;align-items:center;gap:10px;padding:11px 0;border-bottom:1px solid var(--line)}.taskrow:last-child,.noterow:last-child{border:0}.taskrow span,.noterow span{flex:1;min-width:0;overflow-wrap:anywhere}.taskrow.done span{text-decoration:line-through;color:#8291aa}.taskrow input{width:19px;height:19px;accent-color:var(--cyan)}.career{cursor:pointer;transition:.18s}.career:hover{transform:translateY(-2px);border-color:var(--cyan)}.career .emoji{font-size:27px}.roadstep{border-left:2px solid #4d668b;padding:0 0 17px 17px;margin-left:7px;position:relative}.roadstep:before{content:"";position:absolute;left:-6px;top:5px;width:10px;height:10px;border-radius:50%;background:var(--cyan)}.resource a{display:inline-block;margin-top:7px}.notice{background:#172c40;border:1px solid #35516c;color:#d2e9f4;border-radius:12px;padding:12px;font-size:12px;margin:10px 0}.empty{text-align:center;padding:25px;color:var(--muted)}.badgecard{border:1px solid var(--line);border-radius:14px;padding:14px}.badgecard.locked{opacity:.45}.modal{position:fixed;inset:0;background:#020817dd;z-index:50;display:none;place-items:center;padding:15px}.modal.open{display:grid}.modalbox{width:min(720px,100%);max-height:88vh;overflow:auto;background:#111d32;border:1px solid #506487;border-radius:19px;padding:20px;box-shadow:var(--shadow)}.modalhead{display:flex;justify-content:space-between;align-items:center;gap:12px}.close{background:#263752;color:white;border:1px solid #405675;border-radius:9px;padding:7px 11px}.footer{text-align:center;color:#7183a2;font-size:11px;padding:30px 0}.mobilebar{display:none}.hidden{display:none!important}
+@media(max-width:1000px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.grid.four{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.sidebar{display:none}.main{margin:0;padding:16px 13px 95px}.grid,.grid.two,.grid.four{grid-template-columns:1fr 1fr;gap:10px}.card{padding:14px}.mobilebar{display:flex;position:fixed;z-index:30;bottom:0;left:0;right:0;background:#0a1427f5;border-top:1px solid var(--line);justify-content:space-around;padding:7px 2px calc(7px + env(safe-area-inset-bottom));backdrop-filter:blur(12px)}.mobilebar button{border:0;background:none;color:#aebbd2;font-size:10px;padding:4px}.mobilebar button span{display:block;font-size:18px}.mobilebar button.active{color:var(--cyan)}.topdate{display:none}}
+@media(max-width:430px){.grid,.grid.two,.grid.four{grid-template-columns:1fr}.hero h2{font-size:29px}.topbar h1{font-size:23px}}
+</style>
+</head>
+<body>
+<div class="layout">
+<aside class="sidebar">
+ <div class="brand"><div class="logo">S</div><div><strong>STUDY HUB</strong><small>LEARN · GROW · ACHIEVE</small></div></div>
+ <div class="navlabel">LEARN</div>
+ <button class="nav active" data-page="dashboard"><span class="ico">⌂</span>Dashboard</button>
+ <button class="nav" data-page="library"><span class="ico">📚</span>Books & Resources</button>
+ <button class="nav" data-page="careers"><span class="ico">🚀</span>Career Roadmaps</button>
+ <button class="nav" data-page="skills"><span class="ico">⚡</span>Skills Academy</button>
+ <button class="nav" data-page="assistant"><span class="ico">✨</span>Study Helper</button>
+ <div class="navlabel">MY STUDY SPACE</div>
+ <button class="nav" data-page="planner"><span class="ico">🗓️</span>Daily Study Planner</button>
+ <button class="nav" data-page="notes"><span class="ico">📝</span>Notes & My PDFs</button>
+ <button class="nav" data-page="progress"><span class="ico">🏆</span>Progress & Rewards</button>
+ <button class="nav" data-page="scholarships"><span class="ico">🎓</span>Scholarships & Exams</button>
+ <div class="navlabel">WEBSITE MANAGEMENT</div>
+ <button class="nav" data-page="admin"><span class="ico">⚙️</span>Admin Panel</button>
+ <div class="side-note">A student-friendly learning space. Use trusted sources and keep learning one step at a time.</div>
+</aside>
+<main class="main">
+<header class="topbar"><div><div class="eyebrow">YOUR PERSONAL LEARNING SPACE</div><h1 id="page-title">Welcome to STUDY HUB</h1></div><div class="muted topdate" id="today"></div></header>
+
+<section class="page active" id="page-dashboard">
+ <div class="hero"><div class="eyebrow">DREAM BIG. START TODAY.</div><h2>Build your future, one smart step at a time.</h2><p>Find books, explore career roadmaps, create a study routine, build real-world skills and track your learning journey.</p><button class="btn" data-go="careers">Explore Careers →</button><button class="btn secondary" data-go="library">Open Digital Library</button></div>
+ <div class="sectionhead"><div><h2>Your learning snapshot</h2><p class="muted tiny">Your activity saved on this device.</p></div></div>
+ <div class="grid four"><div class="card"><div class="label">TASKS COMPLETED</div><div class="stat" id="dash-done">0</div></div><div class="card"><div class="label">NOTES SAVED</div><div class="stat" id="dash-notes">0</div></div><div class="card"><div class="label">STUDY STREAK</div><div class="stat" id="dash-streak">0 days</div></div><div class="card"><div class="label">POINTS EARNED</div><div class="stat" id="dash-points">0</div></div></div>
+ <div class="sectionhead"><h2>Explore STUDY HUB</h2></div>
+ <div class="grid two">
+  <div class="card"><div class="featureicon">📚</div><h3>Digital Library</h3><p>NCERT, CBSE, ePathshala, DIKSHA, reference books and learning portals.</p><button class="btn small" data-go="library">Browse resources</button></div>
+  <div class="card"><div class="featureicon">🧭</div><h3>Career Roadmaps</h3><p>See what to study from school onwards for different career paths.</p><button class="btn small" data-go="careers">Find your roadmap</button></div>
+  <div class="card"><div class="featureicon">🗓️</div><h3>Daily Study Planner</h3><p>Add tasks, tick completed work and build consistent habits.</p><button class="btn small" data-go="planner">Plan today</button></div>
+  <div class="card"><div class="featureicon">✨</div><h3>Study Helper</h3><p>Get built-in study tips and help with planning, revision and learning.</p><button class="btn small purple" data-go="assistant">Ask for help</button></div>
+ </div>
+ <div class="notice">STUDY HUB does not contain online quizzes or mock-test games. It focuses on learning resources, roadmaps, planning, notes and skill development.</div>
+</section>
+
+<section class="page" id="page-library">
+ <div class="sectionhead"><div><h2>Books & Learning Resources 📚</h2><p class="muted">Open trusted education websites and find books by class or subject.</p></div></div>
+ <div class="card"><div class="grid two"><div><label class="tiny muted">Choose class</label><select id="book-class" class="field"><option value="all">All classes</option><option>Class 1</option><option>Class 2</option><option>Class 3</option><option>Class 4</option><option>Class 5</option><option>Class 6</option><option>Class 7</option><option>Class 8</option><option>Class 9</option><option>Class 10</option><option>Class 11</option><option>Class 12</option></select></div><div><label class="tiny muted">Search resources</label><input id="resource-search" class="field" placeholder="Search NCERT, Science, English..."></div></div><p class="tiny muted">Select a class, then open the relevant official portal and choose the subject and textbook. Some portals offer PDFs, e-books, videos or interactive lessons.</p></div>
+ <div class="sectionhead"><h2>School textbooks & study portals</h2></div><div class="grid two" id="resource-list"></div>
+ <div class="sectionhead"><h2>More learning libraries</h2></div><div class="grid two">
+  <article class="card resource"><h3>📖 National Digital Library of India</h3><p>Search a wide collection of learning materials and academic resources.</p><a class="btn small" href="https://ndl.iitkgp.ac.in/" target="_blank" rel="noopener">Open NDLI ↗</a></article>
+  <article class="card resource"><h3>🌐 Open Textbook Library</h3><p>Open textbooks across many subjects; check the level and suitability.</p><a class="btn small" href="https://open.umn.edu/opentextbooks" target="_blank" rel="noopener">Open Library ↗</a></article>
+  <article class="card resource"><h3>🔬 Khan Academy</h3><p>Free lessons and practice for maths, science and other subjects.</p><a class="btn small" href="https://www.khanacademy.org/" target="_blank" rel="noopener">Learn on Khan Academy ↗</a></article>
+  <article class="card resource"><h3>💻 MIT OpenCourseWare</h3><p>Advanced university-level course materials for independent exploration.</p><a class="btn small" href="https://ocw.mit.edu/" target="_blank" rel="noopener">Open MIT OCW ↗</a></article>
+ </div>
+ <div class="notice">Copyright note: STUDY HUB links to official or openly licensed resources. It does not host or distribute unauthorised copies of paid books or copyrighted PDFs.</div>
+</section>
+
+<section class="page" id="page-careers">
+ <div class="sectionhead"><div><h2>Career Explorer & Roadmaps 🚀</h2><p class="muted">Choose a career to see subjects, school-stage preparation, further study and useful skills.</p></div></div>
+ <div class="toolbar"><input id="career-search" class="field" placeholder="Search: Doctor, Police, Engineer, Artist..."><select id="career-category" class="field"><option value="all">All career areas</option><option>Government</option><option>Medical</option><option>Technology</option><option>Engineering</option><option>Science</option><option>Creative</option><option>Business</option><option>Education</option></select></div>
+ <div class="grid" id="career-list"></div>
+ <div class="notice">Career routes and eligibility can change. This is a starting guide, not a promise of admission or selection. Always check the current official course and recruitment notice with a trusted adult or teacher.</div>
+</section>
+
+<section class="page" id="page-planner">
+ <div class="sectionhead"><div><h2>Daily Study Planner 🗓️</h2><p class="muted">Turn big goals into small, achievable actions.</p></div></div>
+ <div class="grid two"><div class="card"><h3>Add a study task</h3><form id="task-form"><label class="tiny muted">Task</label><input id="task-name" class="field" maxlength="120" required placeholder="e.g. Read Science chapter 3"><label class="tiny muted">Subject</label><select id="task-subject" class="field"><option>General</option><option>Mathematics</option><option>Science</option><option>English</option><option>Social Science</option><option>Computer</option><option>Hindi</option><option>Revision</option><option>Project</option></select><label class="tiny muted">Target date</label><input id="task-date" type="date" class="field"><button class="btn" type="submit">+ Add Task</button></form></div><div class="card"><h3>Today's progress</h3><div class="stat" id="task-percent">0%</div><div class="progress"><span id="task-progress"></span></div><p id="task-summary" class="muted tiny">0 of 0 tasks completed</p><p class="muted tiny">Complete tasks to earn learning points.</p></div></div>
+ <div class="card" style="margin-top:14px"><div class="sectionhead"><h3>Your task list</h3><button class="btn secondary small" id="clear-done">Clear completed</button></div><div id="task-list"></div></div>
+ <div class="card" style="margin-top:14px"><h3>Simple study routine</h3><div class="grid two"><p>🌅 <b>Start:</b> Choose 2–3 important tasks for today.</p><p>📘 <b>Focus:</b> Study one topic at a time and take short breaks.</p><p>🔁 <b>Review:</b> Recall what you learned without looking first.</p><p>🌙 <b>Finish:</b> Tick completed work and plan tomorrow.</p></div></div>
+</section>
+
+<section class="page" id="page-notes">
+ <div class="sectionhead"><div><h2>Notes & My PDFs 📝</h2><p class="muted">Write your own notes, save them on this device, print or save them as PDF.</p></div></div>
+ <div class="grid two"><div class="card"><form id="note-form"><label class="tiny muted">Note title</label><input id="note-title" class="field" required maxlength="100" placeholder="Chapter or topic name"><label class="tiny muted">Subject</label><select id="note-subject" class="field"><option>General</option><option>Mathematics</option><option>Science</option><option>English</option><option>Social Science</option><option>Computer</option><option>Hindi</option></select><label class="tiny muted">Write your note</label><textarea id="note-body" class="field" rows="8" required placeholder="Write your key points here..."></textarea><button class="btn" type="submit">Save Note</button></form></div><div class="card"><h3>Saved notes</h3><div id="note-list"></div><button class="btn secondary small" id="print-notes">Print / Save notes as PDF</button></div></div>
+ <div class="notice">For textbook PDFs, use the official links in Books & Resources. Your personal notes are stored in this browser on this device.</div>
+</section>
+
+<section class="page" id="page-progress">
+ <div class="sectionhead"><div><h2>Progress & Rewards 🏆</h2><p class="muted">Celebrate consistency, completed tasks and saved notes.</p></div></div>
+ <div class="grid four"><div class="card"><div class="label">TOTAL POINTS</div><div class="stat" id="progress-points">0</div></div><div class="card"><div class="label">TASKS COMPLETED</div><div class="stat" id="progress-done">0</div></div><div class="card"><div class="label">NOTES CREATED</div><div class="stat" id="progress-notes">0</div></div><div class="card"><div class="label">CURRENT STREAK</div><div class="stat" id="progress-streak">0</div></div></div>
+ <div class="card" style="margin-top:14px"><h3>Achievement badges</h3><div class="grid" id="badge-list"></div></div>
+</section>
+
+<section class="page" id="page-skills">
+ <div class="sectionhead"><div><h2>Skills Academy ⚡</h2><p class="muted">Skills to build alongside school subjects.</p></div></div>
+ <div class="grid" id="skill-list"></div>
+ <div class="card" style="margin-top:14px"><h3>Project ideas to learn by doing</h3><div class="grid two"><p>🌱 Make a small plant-growth observation diary.</p><p>💻 Build a simple personal webpage.</p><p>📊 Create a weekly study tracker.</p><p>📚 Write a short book summary.</p><p>🌍 Make a poster about saving water.</p><p>🔭 Keep a science observation journal.</p></div></div>
+</section>
+
+<section class="page" id="page-assistant">
+ <div class="sectionhead"><div><h2>Study Helper ✨</h2><p class="muted">A built-in offline helper for study habits and learning guidance.</p></div></div>
+ <div class="grid two"><div class="card"><h3>Ask a study question</h3><div id="helper-chat" style="max-height:330px;overflow:auto"><div class="notice">Hello! Ask about making a timetable, revision, focus, school subjects or choosing a career. This built-in helper is not a live AI service.</div></div><form id="helper-form"><input id="helper-input" class="field" required placeholder="How should I revise Science?"><button class="btn" type="submit">Ask Helper</button></form></div><div class="card"><h3>Quick help</h3><button class="btn secondary" data-prompt="Make me a simple study timetable">Study timetable</button><button class="btn secondary" data-prompt="How can I revise a chapter?">Revision method</button><button class="btn secondary" data-prompt="How do I choose a career?">Career choice</button><button class="btn secondary" data-prompt="How can I improve my English?">Improve English</button><button class="btn secondary" data-prompt="How do I start learning Python?">Start coding</button></div></div>
+</section>
+
+<section class
